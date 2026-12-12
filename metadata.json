@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger",
+  "description": "Personal finance tracker with expense categorization, monthly budgets, visual spending charts, CSV reports, and receipt scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
